@@ -1,0 +1,2 @@
+# Chá Revelação
+Publique index.html no GitHub Pages. API Apps Script já configurada no HTML. Mantenha a planilha privada. Teste uma confirmação real em navegador anônimo e confira a planilha antes de compartilhar. O POST usa text/plain para evitar preflight CORS; o retorno JSON precisa ser legível pelo navegador. Se houver falha de rede, confira a planilha antes de repetir. Prazo: 15/01/2027, horário de Brasília. Não há deduplicação no servidor.
